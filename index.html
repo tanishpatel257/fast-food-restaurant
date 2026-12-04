@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite - Fast Food Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">Quick<span>Bite.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-btn" onclick="showCart()">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO QUICKBITE</p>
+            <h1>Delicious Food<br>Made With <span>Love.</span></h1>
+            <p class="hero-description">
+                Fresh ingredients, amazing taste and fast delivery.
+                Enjoy your favourite food with QuickBite.
+            </p>
+            <a href="#menu" class="primary-btn">Explore Menu →</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+              alt="Delicious Burger">
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="section-heading">
+            <p>OUR CATEGORIES</p>
+            <h2>What Would You Like?</h2>
+        </div>
+
+        <div class="category-grid">
+            <div class="category-card">🍔 <h3>Burgers</h3></div>
+            <div class="category-card">🍕 <h3>Pizza</h3></div>
+            <div class="category-card">🍟 <h3>Fries</h3></div>
+            <div class="category-card">🥤 <h3>Drinks</h3></div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu-section" id="menu">
+        <div class="section-heading">
+            <p>OUR SPECIAL MENU</p>
+            <h2>Popular Dishes</h2>
+        </div>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Cheese Burger">
+                <div class="food-info">
+                    <h3>Cheese Burger</h3>
+                    <p>Fresh and cheesy burger.</p>
+                    <div class="food-bottom">
+                        <strong>₹149</strong>
+                        <button onclick="addToCart('Cheese Burger',149)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+                <div class="food-info">
+                    <h3>Italian Pizza</h3>
+                    <p>Delicious cheesy pizza.</p>
+                    <div class="food-bottom">
+                        <strong>₹249</strong>
+                        <button onclick="addToCart('Italian Pizza',249)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" alt="French Fries">
+                <div class="food-info">
+                    <h3>French Fries</h3>
+                    <p>Crispy golden potato fries.</p>
+                    <div class="food-bottom">
+                        <strong>₹99</strong>
+                        <button onclick="addToCart('French Fries',99)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1527169402691-a3fb8c8e6d7e?w=600" alt="Cold Drink">
+                <div class="food-info">
+                    <h3>Cold Drink</h3>
+                    <p>Refreshing chilled drink.</p>
+                    <div class="food-bottom">
+                        <strong>₹59</strong>
+                        <button onclick="addToCart('Cold Drink',59)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+        <div>
+            <p class="tagline">ABOUT QUICKBITE</p>
+            <h2>Good Food, Great Mood!</h2>
+            <p>
+                At QuickBite, we serve delicious food made with
+                fresh ingredients. Our goal is to make every meal
+                special and enjoyable.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Visit QuickBite Today!</h2>
+        <p>Fresh food and amazing taste are waiting for you.</p>
+        <a href="mailto:hello@quickbite.com" class="primary-btn">Contact Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Quick<span>Bite.</span></h2>
+        <p>© 2026 QuickBite. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
